@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2016",            /* Convert modern JS to older JS for compatibility */
+    "module": "commonjs",          /* Node.js uses CommonJS modules */
+    "rootDir": "./src",            /* Where our .ts files live */
+    "outDir": "./dist",            /* Where the compiled .js files will go */
+    "esModuleInterop": true,       /* Allows 'import express from "express"' */
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                /* 🛑 The most important line. No loose code allowed. */
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}
